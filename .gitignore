@@ -1,0 +1,12 @@
+.env
+*.db
+__pycache__/
+.pytest_cache/
+.venv/
+instance/
+pytest-cache-files-*/
+_pytest_tmp*/
+
+node_modules/
+.env.*
+!.env.example
